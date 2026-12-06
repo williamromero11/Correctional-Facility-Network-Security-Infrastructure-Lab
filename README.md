@@ -104,6 +104,42 @@ The lab was tested to verify network connectivity, domain services, and security
 
 ## Screenshots
 
+### Network Architecture and Interfaces
+
+![Network topology](images/01-network-topology.png)
+![pfSense interface assignments](images/02-pfsense-interfaces.png)
+![WAN and LAN configuration](images/03-pfsense-wan-lan.png)
+![OPT1 through OPT3 configuration](images/04-pfsense-opt1-opt3.png)
+![OPT4 through OPT6 configuration](images/05-pfsense-opt4-opt6.png)
+
+### Firewall Configuration
+
+![WAN firewall rules](images/06-firewall-wan.png)
+![LAN firewall rules](images/07-firewall-lan.png)
+![OPT1 firewall rules](images/08-firewall-opt1.png)
+![OPT2 firewall rules](images/09-firewall-opt2.png)
+![OPT3 firewall rules](images/10-firewall-opt3.png)
+![OPT4 firewall rules](images/11-firewall-opt4.png)
+![OPT5 firewall rules](images/12-firewall-opt5.png)
+![OPT6 firewall rules](images/13-firewall-opt6.png)
+
+### DHCP and Active Directory
+
+![OPT1 DHCP configuration](images/14-dhcp-opt1-lan.png)
+![OPT6 DHCP configuration](images/15-dhcp-opt6.png)
+![Active Directory users and groups](images/16-active-directory-users-groups.png)
+![Domain-joined workstation](images/17-domain-joined-workstation.png)
+
+### Departmental File Shares and Permissions
+
+![Departmental file shares](images/18-departmental-file-shares.png)
+![Medical folder permissions](images/19-medical-folder-permissions.png)
+
+### Windows Security Auditing
+
+![Event ID 5145 network share auditing](images/20-windows-event-5145-medical-share.png)
+![Event ID 4663 file system auditing](images/21-windows-event-4663-medical-filesystem.png)
+
 Screenshots documenting the network configuration, Active Directory environment, firewall policies, and validation results will be included here.
 
 ## Disclaimer
