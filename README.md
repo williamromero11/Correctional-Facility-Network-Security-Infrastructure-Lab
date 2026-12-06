@@ -121,18 +121,18 @@ The lab was tested to verify network connectivity, domain services, and security
 ![OPT3 firewall rules](images/10-firewall-opt3.png)
 ![OPT4 firewall rules](images/11-firewall-opt4.png)
 ![OPT5 firewall rules](images/12-firewall-opt5.png)
-![OPT6 firewall rules](images/13-firewall-opt6.png)
+![OPT6 DHCP configuration](images/15-dhcp-opt6-security.png)
 
 ### DHCP and Active Directory
 
 ![OPT1 DHCP configuration](images/14-dhcp-opt1-lan.png)
 ![OPT6 DHCP configuration](images/15-dhcp-opt6.png)
 ![Active Directory users and groups](images/16-active-directory-users-groups.png)
-![Domain-joined workstation](images/17-domain-joined-workstation.png)
+![Domain-joined workstation](images/16-domain-joined-workstation.png)
 
 ### Departmental File Shares and Permissions
 
-![Departmental file shares](images/18-departmental-file-shares.png)
+![Departmental file shares](images/17-departmental-file-shares.png)
 ![Medical folder permissions](images/19-medical-folder-permissions.png)
 
 ### Windows Security Auditing
