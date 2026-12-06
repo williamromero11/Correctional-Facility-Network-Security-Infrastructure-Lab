@@ -58,6 +58,16 @@ Configured pfSense with separate interfaces for each department.
 - Allowed authorized access to required domain services.
 - Configured outbound HTTP and HTTPS connectivity.
 
+## Technical Highlights
+
+- Designed six isolated departmental IPv4 networks.
+- Configured centralized Active Directory authentication.
+- Implemented department-based security groups and file permissions.
+- Applied least-privilege access controls to departmental resources.
+- Configured pfSense firewall rules to restrict lateral network communication.
+- Enabled Windows Security auditing for file-system and network-share activity.
+- Verified firewall enforcement through packet logs and connectivity testing.
+
 ### 2. Active Directory
 
 Deployed Windows Server Active Directory Domain Services.
@@ -89,18 +99,17 @@ Configured Windows auditing to monitor file access and sharing activity.
 
 ## Validation and Testing
 
-The lab was tested to verify network connectivity, domain services, and security restrictions.
-
-| Test | Expected Result |
-|---|---|
-| DHCP address assignment | Successful |
-| DNS connectivity to domain controller | Successful |
-| SMB connectivity to domain controller | Successful |
-| Outbound HTTPS connectivity | Successful |
-| Authorized departmental share access | Successful |
-| Unauthorized departmental share access | Blocked |
-| Inter-network access | Blocked by firewall policy |
-| Windows security auditing | Events generated and verified |
+| Test | Validation Method | Result |
+|---|---|---|
+| DHCP address assignment | Verified DHCP leases on departmental networks | Successful |
+| DNS connectivity | Tested connectivity to 192.168.50.10 on port 53 | Successful |
+| SMB connectivity | Tested connectivity to 192.168.50.10 on port 445 | Successful |
+| Outbound HTTPS | Tested TCP connectivity on port 443 | Successful |
+| Authorized share access | Tested departmental share access | Successful |
+| Unauthorized share access | Tested cross-department access restrictions | Blocked |
+| Network segmentation | Verified firewall blocks in pfSense logs | Successful |
+| File system auditing | Verified Windows Security Event ID 4663 | Successful |
+| Network share auditing | Verified Windows Security Event ID 5145 | Successful |
 
 ## Screenshots
 
@@ -127,12 +136,14 @@ The lab was tested to verify network connectivity, domain services, and security
 
 ![OPT1 DHCP configuration](images/14-dhcp-opt1-lan.png)
 ![OPT6 DHCP configuration](images/15-dhcp-opt6-security.png)
-![Active Directory users and groups](images/22-active-directory-users-groups.png)
 ![Domain-joined workstation](images/16-domain-joined-workstation.png)
+![Departmental file shares](images/17-departmental-file-shares.png)
+![Active Directory users and groups](images/22-active-directory-users-groups.png)
+
 
 ### Departmental File Shares and Permissions
 
-![Departmental file shares](images/17-departmental-file-shares.png)
+
 ![Medical folder permissions](images/19-medical-folder-permissions.png)
 
 ### Windows Security Auditing
