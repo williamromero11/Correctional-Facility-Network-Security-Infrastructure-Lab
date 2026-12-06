@@ -127,7 +127,7 @@ The lab was tested to verify network connectivity, domain services, and security
 
 ![OPT1 DHCP configuration](images/14-dhcp-opt1-lan.png)
 ![OPT6 DHCP configuration](images/15-dhcp-opt6-security.png)
-![Active Directory users and groups](images/16-active-directory-users-groups.png)
+![Active Directory users and groups](images/22-active-directory-users-groups.png)
 ![Domain-joined workstation](images/16-domain-joined-workstation.png)
 
 ### Departmental File Shares and Permissions
